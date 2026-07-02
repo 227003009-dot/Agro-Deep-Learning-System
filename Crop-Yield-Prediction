@@ -1,0 +1,31 @@
+# 🌾 Crop Yield Prediction Using Deep Learning
+
+## 📌 Overview
+This project predicts crop yield categories using Deep Learning based on agricultural factors such as rainfall, temperature, pesticide usage, crop type, and cultivation area. The model helps estimate yield efficiently for better agricultural planning.
+
+## 🚀 Features
+- Data preprocessing and feature engineering
+- Deep Learning model for crop yield prediction
+- Interactive prediction interface using Gradio
+- Model evaluation and performance analysis
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- TensorFlow / Keras
+- Scikit-learn
+- Matplotlib
+- Gradio
+
+## 📂 Dataset
+The dataset contains agricultural information such as crop type, area, rainfall, temperature, pesticide usage, and crop yield.
+
+## ▶️ How to Run
+1. Clone this repository.
+2. Install the required libraries.
+3. Run the Jupyter Notebook.
+4. Launch the Gradio interface to make predictions.
+
+## 👨‍💻 Author
+*Ajay K*
